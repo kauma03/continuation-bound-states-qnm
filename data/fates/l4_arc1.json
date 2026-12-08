@@ -1,0 +1,182 @@
+{
+ "ell": 4,
+ "path": "arc:1",
+ "levels": [
+  {
+   "n": 0,
+   "carried": true,
+   "kind": "bound",
+   "k": 0,
+   "status": "done",
+   "end": [
+    9.448572406416568e-17,
+    1.5430689751518614
+   ]
+  },
+  {
+   "n": 1,
+   "carried": true,
+   "kind": "bound",
+   "k": 1,
+   "status": "done",
+   "end": [
+    -2.031481608849961e-15,
+    1.3605980606322283
+   ]
+  },
+  {
+   "n": 2,
+   "carried": true,
+   "kind": "bound",
+   "k": 2,
+   "status": "done",
+   "end": [
+    7.26225145101543e-17,
+    1.1860156668962336
+   ]
+  },
+  {
+   "n": 3,
+   "carried": true,
+   "kind": "bound",
+   "k": 3,
+   "status": "done",
+   "end": [
+    6.248995538933973e-17,
+    1.020538418633808
+   ]
+  },
+  {
+   "n": 4,
+   "carried": true,
+   "kind": "bound",
+   "k": 4,
+   "status": "done",
+   "end": [
+    -1.3918410645436413e-16,
+    0.8655067850847785
+   ]
+  },
+  {
+   "n": 5,
+   "carried": true,
+   "kind": "bound",
+   "k": 5,
+   "status": "done",
+   "end": [
+    -2.765491594821446e-16,
+    0.7223304091674111
+   ]
+  },
+  {
+   "n": 6,
+   "carried": true,
+   "kind": "bound",
+   "k": 6,
+   "status": "done",
+   "end": [
+    -7.85590423258316e-15,
+    0.5923867912814023
+   ]
+  },
+  {
+   "n": 7,
+   "carried": true,
+   "kind": "bound",
+   "k": 7,
+   "status": "done",
+   "end": [
+    3.8058307415584607e-13,
+    0.4768676369220941
+   ]
+  },
+  {
+   "n": 8,
+   "carried": true,
+   "kind": "bound",
+   "k": 8,
+   "status": "done",
+   "end": [
+    -3.9906521710006e-15,
+    0.37658644471851405
+   ]
+  },
+  {
+   "n": 9,
+   "carried": true,
+   "kind": "bound",
+   "k": 9,
+   "status": "done",
+   "end": [
+    1.474477222234696e-16,
+    0.29178989552228574
+   ]
+  },
+  {
+   "n": 10,
+   "carried": true,
+   "kind": "bound",
+   "k": 10,
+   "status": "done",
+   "end": [
+    1.1968556702174356e-15,
+    0.222038668644753
+   ]
+  },
+  {
+   "n": 11,
+   "carried": true,
+   "kind": "bound",
+   "k": 11,
+   "status": "done",
+   "end": [
+    1.087762946645948e-13,
+    0.16621616673233208
+   ]
+  },
+  {
+   "n": 12,
+   "carried": true,
+   "kind": "bound",
+   "k": 12,
+   "status": "done",
+   "end": [
+    -9.394237281214072e-14,
+    0.12267691078721242
+   ]
+  },
+  {
+   "n": 13,
+   "carried": true,
+   "kind": "bound",
+   "k": 13,
+   "status": "done",
+   "end": [
+    2.0868777488739976e-14,
+    0.08948565849993219
+   ]
+  },
+  {
+   "n": 14,
+   "carried": false,
+   "kind": "timeout",
+   "k": null,
+   "status": "timeout",
+   "end": [
+    0.8572206520116726,
+    -1.9016593936386856
+   ]
+  },
+  {
+   "n": 15,
+   "carried": false,
+   "kind": "timeout",
+   "k": null,
+   "status": "timeout",
+   "end": [
+    0.7669606739066016,
+    -2.3442609490676696
+   ]
+  }
+ ]
+}

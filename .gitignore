@@ -1,0 +1,15 @@
+build/
+__pycache__/
+*.egg-info/
+.DS_Store
+*.tmp
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*Notes.bib
+.pytest_cache/
